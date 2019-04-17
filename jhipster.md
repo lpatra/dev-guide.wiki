@@ -15,3 +15,8 @@ yarn global add generator-jhipster
 yarn global add generator-jhipster-x
 yarn global add generator-jhipster-vuejs2
 ```
+
+### Create as follows
+```
+yo jhipster-vuejs2
+```
