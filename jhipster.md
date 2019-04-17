@@ -1,7 +1,12 @@
 ### Install dependencies
-- **Java** - use `sdkman` to install it
-- **Node JS** - use `nvm` to install it
-- **Yarn** - use `npm` to install it 
+- **Java**
+  - use [sdkman](https://sdkman.io/install) to install it
+- **Node JS** - use [nvm](https://github.com/creationix/nvm) to install it
+- **Yarn** - check [here](https://yarnpkg.com/lang/en/docs/install)
+  - you might have to set the path
+```
+export PATH="$PATH:`yarn global bin`:$HOME/.config/yarn/global/node_modules/.bin"
+``` 
 
 ### Install via yarn the following
 ```sh
