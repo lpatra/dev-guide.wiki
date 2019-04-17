@@ -18,5 +18,9 @@ yarn global add generator-jhipster-vuejs2
 
 ### Create as follows
 ```
-yo jhipster-vuejs2
+jhipster
+```
+- you might have to locally install npm in case of gradle errors
+```
+npm install npm
 ```
