@@ -12,7 +12,7 @@
     - Linux
       - `cd $T_WORK/downloads && curl -O https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh`
 - Silent Install of Miniconda
-  - `` bash $T_WORK/downloads/Miniconda3-latest-MacOSX-x86_64.sh -b -p $T_WORK/miniconda3 ``
+  - `` bash $T_WORK/downloads/Miniconda3-latest-*-x86_64.sh -b -p $T_WORK/miniconda3 ``
 - Verify that root miniconda env can be activated
   - `source $T_WORK/miniconda3/bin/activate`
   - `conda update conda`
