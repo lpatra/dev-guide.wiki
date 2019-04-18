@@ -5,4 +5,9 @@ aws configure
 ```
 - Setup a named profile
 ```bash
+aws configure --profile my.profile.name
+```
+- then one can use any aws cli command with the profile as follows
+```bash
+COMMAND --profile my.profile.name
 ```
