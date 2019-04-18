@@ -1,3 +1,15 @@
+### Installation
+- remove existing version
+```bash
+sudo apt-get purge docker-ce
+sudo rm -rf /var/lib/docker
+```
+- install
+```bash
+sudo apt-get update && sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+
+---
 
 ### Note
 - all `docker-compose` compose commands to be run from the directory containing the `docker-compose.yml` file
