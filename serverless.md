@@ -1,9 +1,9 @@
 # Index
 1. [Install Serverless](#install-serverless)
 2. [Create new project](#create-new-project)
-3. [Test locally](#install-serverless)
-4. [Deploy to AWS](#install-serverless)
-5. [Remove from aws](#install-serverless)
+3. [Test locally](#test-the-function-locally)
+4. [Deploy to AWS](#deploy-to-aws)
+5. [Remove from aws](#remove-from-aws)
 5. [Plugins](#plugins)
 
 ---
@@ -33,7 +33,7 @@ export AWS_ACCESS_KEY_ID=<your-key-here>
 export AWS_SECRET_ACCESS_KEY=<your-secret-key-here>
 ```
 
-#### Test the lambda function locally
+#### Test the function locally
 ```bash
 sls invoke local -f FUNCTION_NAME [-d EVENT_DATA]
 
@@ -43,7 +43,7 @@ sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 
 ---
 
-#### Deploy to aws
+#### Deploy to AWS
 - credentials should be set
 ```bash
 sls deploy
