@@ -9,6 +9,8 @@ serverless --version
 sls -v
 ```
 
+---
+
 #### Create a aws node serverless project project
 - create a project by name `my-service`
 ```bash
@@ -30,6 +32,8 @@ sls invoke local -f FUNCTION_NAME [-d EVENT_DATA]
 sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 ```
 
+---
+
 #### Deploy to aws
 - credentials should be set
 ```bash
@@ -39,6 +43,12 @@ sls deploy
 ```bash
 sls deploy --stage prod
 ```
+- deploy just function `add`
+```bash
+sls deploy -f hello
+```
+
+---
 
 #### Remove all artifacts from aws
 ```bash
