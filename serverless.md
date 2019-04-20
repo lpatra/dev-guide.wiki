@@ -4,7 +4,8 @@
 3. [Test locally](#test-the-function-locally)
 4. [Deploy to AWS](#deploy-to-aws)
 5. [Remove from aws](#remove-from-aws)
-6. [Plugins](#plugins)
+6. [Logs](#logs)
+7. [Plugins](#plugins)
 
 ---
 #### Install `serverless`
@@ -62,6 +63,12 @@ sls deploy -f hello
 #### Remove from AWS
 ```bash
 sls remove
+```
+
+#### Logs
+- check CLoudWatch logs of function add
+```bash
+sls logs -f add
 ```
 
 ---
