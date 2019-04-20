@@ -4,7 +4,7 @@
 3. [Test locally](#test-the-function-locally)
 4. [Deploy to AWS](#deploy-to-aws)
 5. [Remove from aws](#remove-from-aws)
-5. [Plugins](#plugins)
+6. [Plugins](#plugins)
 
 ---
 #### Install `serverless`
