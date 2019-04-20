@@ -35,6 +35,10 @@ sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 ```bash
 sls deploy
 ```
+- to override `stage` and `region`
+```bash
+sls deploy --stage prod --region eu-west-1
+```
 
 #### Remove all artifacts from aws
 ```bash
