@@ -30,8 +30,13 @@ sls invoke local -f FUNCTION_NAME [-d EVENT_DATA]
 sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 ```
 
-### Deploy
+#### Deploy to aws
 - credentials should be set
 ```bash
 sls deploy
+```
+
+#### Remove all artifacts from aws
+```bash
+sls remove
 ```
