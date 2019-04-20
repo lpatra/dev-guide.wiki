@@ -54,3 +54,10 @@ sls deploy -f hello
 ```bash
 sls remove
 ```
+
+---
+
+### Important Plugins
+```bash
+...
+```
