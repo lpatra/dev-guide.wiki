@@ -1,5 +1,11 @@
 # Index
-- [Install](#Install)
+1. [Install Serverless](#install-serverless)
+2. [Create new project](#create-new-project)
+3. [Test locally](#install-serverless)
+4. [Deploy to AWS](#install-serverless)
+5. [Remove from aws](#install-serverless)
+5. [Plugins](#plugins)
+
 ---
 #### Install `serverless`
 ```bash
@@ -14,7 +20,7 @@ sls -v
 
 ---
 
-#### Create a aws node serverless project project
+#### Create new project
 - create a project by name `my-service`
 ```bash
 sls create --template aws-nodejs --path my-service
@@ -53,14 +59,14 @@ sls deploy -f hello
 
 ---
 
-#### Remove all artifacts from aws
+#### Remove from AWS
 ```bash
 sls remove
 ```
 
 ---
 
-### Important Plugins
+## Plugins
 ```bash
 ...
 ```
