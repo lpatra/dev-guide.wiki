@@ -43,7 +43,7 @@ sls deploy
 ```bash
 sls deploy --stage prod
 ```
-- deploy just function `add`
+- deploy just function `hello`
 ```bash
 sls deploy -f hello
 ```
