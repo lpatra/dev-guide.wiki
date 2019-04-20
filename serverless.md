@@ -21,3 +21,8 @@ serverless create --template aws-nodejs --path my-service
 export AWS_ACCESS_KEY_ID=<your-key-here>
 export AWS_SECRET_ACCESS_KEY=<your-secret-key-here>
 ```
+
+#### Test the lambda function locally
+```bash
+sls invoke -f FUNCTION_NAME
+```
