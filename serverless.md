@@ -24,5 +24,8 @@ export AWS_SECRET_ACCESS_KEY=<your-secret-key-here>
 
 #### Test the lambda function locally
 ```bash
-sls invoke local -f FUNCTION_NAME [PARAMS...]
+sls invoke local -f FUNCTION_NAME [-d EVENT_DATA]
+
+# Example
+sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 ```
