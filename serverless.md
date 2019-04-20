@@ -67,6 +67,7 @@ sls remove
 ---
 
 ## Plugins
+### Serverless Offline
 ```bash
-...
+npm install --save-dev serverless-offline
 ```
