@@ -29,3 +29,9 @@ sls invoke local -f FUNCTION_NAME [-d EVENT_DATA]
 # Example
 sls invoke local -f hello -d '{\"name\": \"James Bond!\"}'
 ```
+
+### Deploy
+- credentials should be set
+```bash
+sls deploy
+```
