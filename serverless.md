@@ -66,9 +66,9 @@ sls remove
 ```
 
 #### Logs
-- check CLoudWatch logs of function add
+- Get last `5m` logs of function `add` for `prod` stage
 ```bash
-sls logs -f add
+sls logs -f add -s prod --startTime 5m
 ```
 
 ---
