@@ -12,7 +12,7 @@ sls -v
 #### Create a aws node serverless project project
 - create a project by name `my-service`
 ```bash
-serverless create --template aws-nodejs --path my-service
+sls create --template aws-nodejs --path my-service
 ```
 
 
@@ -24,5 +24,5 @@ export AWS_SECRET_ACCESS_KEY=<your-secret-key-here>
 
 #### Test the lambda function locally
 ```bash
-sls invoke -f FUNCTION_NAME
+sls invoke local -f FUNCTION_NAME [PARAMS...]
 ```
