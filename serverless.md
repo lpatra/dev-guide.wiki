@@ -74,5 +74,5 @@ npm install --save-dev serverless-offline
 ```
 - run
 ```bash
-serverless offline
+sls offline
 ```
