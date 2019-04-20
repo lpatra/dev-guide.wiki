@@ -1,3 +1,6 @@
+# Index
+- [Install](#Install)
+---
 #### Install `serverless`
 ```bash
 npm install -g serverless
