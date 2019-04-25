@@ -28,3 +28,7 @@ config.ssh.forward_x11 = true
 ```bash
 vagrant ssh-config
 ```
+- based find the key location from the ssh config result ssh as follows
+```bash
+ssh -X -p 2222 -i IDENTITY_FILE_PATH vagrant@localhost xclock
+```
