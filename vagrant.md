@@ -4,5 +4,8 @@
 vagrant up
 
 # shut down
-vagrant down
+vagrant halt
+
+# vagrant reload config
+vagrant reload 
 ```
