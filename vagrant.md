@@ -9,7 +9,7 @@ vagrant halt
 # vagrant reload config
 vagrant reload
 
-# vagrant destroy the vm
+# vagrant remove the vm and all its resources
 vagrant destroy 
 ```
 
