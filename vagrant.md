@@ -7,7 +7,10 @@ vagrant up
 vagrant halt
 
 # vagrant reload config
-vagrant reload 
+vagrant reload
+
+# vagrant destroy the vm
+vagrant destroy 
 ```
 
 ---
