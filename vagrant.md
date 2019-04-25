@@ -17,3 +17,10 @@ vagrant reload
 vagrant plugin install vagrant-vbguest
 vagrant plugin install vagrant-disksize
 ```
+
+
+### x11 forwarding
+- the following config news to be set
+```ruby
+config.ssh.forward_x11 = true
+```
