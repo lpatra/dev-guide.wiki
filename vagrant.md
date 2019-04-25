@@ -24,3 +24,7 @@ vagrant plugin install vagrant-disksize
 ```ruby
 config.ssh.forward_x11 = true
 ```
+- check the vagrant ssh config
+```bash
+vagrant ssh-config
+```
