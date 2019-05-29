@@ -1,3 +1,8 @@
+### Login with mongo cli
+```bash
+mongo -h localhost -u root
+```
+
 ### Create a table with indexes for geospatial queries
 ```bash
 use test
