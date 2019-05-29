@@ -13,5 +13,13 @@ db.places.save({name: 'MyTestPlace', mapLocation: {type: "Point", coordinates: [
 ```
 
 ### Query geospatial indexed table for a radius query
-```bash
+```javascript
+db.places.find({ 
+  mapLocation: { 
+    $nearSphere: { 
+        $geometry: { type: "Point", coordinates: [ 72.93414657, 12.82302903 ] }, 
+        $maxDistance: 50 * 1000 
+    }
+  }
+})
 ``` 
