@@ -26,6 +26,10 @@ sls -v
 ```bash
 sls create --template aws-nodejs --path my-service
 ```
+- create a project by name `my-service` with typescript
+```bash
+sls create --template aws-nodejs-typescript --path my-service 
+```
 
 
 #### Set up creds
