@@ -29,7 +29,7 @@
 
 ### Representing Graphs
 - [Adjacency Matrix](https://en.wikipedia.org/wiki/Adjacency_matrix)
-  - **O(V<sup>2</sup>)** space complexity
-  - **O(1)** search time complexity
+  - space efficient for dense graph - **O(V<sup>2</sup>)** space complexity
+  - **O(1)** time complexity for a edge weight lookup
   - **O(V<sup>2</sup>)** time complexity to iterate over all nodes
 - [Adjacency List]()
