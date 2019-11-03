@@ -33,6 +33,18 @@ pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-lts-firmware
 ```
 
 ---
+### generate the fstab
+```bash
+genfstab -U -p /mnt >> /mnt/etc/fstab
+```
+
+
+---
+### chroot to the system
+```bash
+arch-chroot /mnt
+```
+---
 ### setup network
 * install packages
 ```bash
