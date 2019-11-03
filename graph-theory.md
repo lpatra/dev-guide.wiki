@@ -43,5 +43,29 @@
 ---
 
 ### Common Graph Theory Problems
-#### Shortest path problem
-Given a weighted graph, find the  shortest path of edges from node A to node B
+- Shortest path problem
+  - Given a weighted graph, find the  shortest path of edges from node A to node B
+  - Algorithms: BFS(unweighted graph), Dijkstra's, Bellman-Ford, Floyd-Warshall, A*, and many more
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+- ProblemName
+  - Description
+  - Algorithms: 
+
+
