@@ -37,3 +37,4 @@
 - Edge List
   - unordered list  of edges
   - `[(u, v, w), ...]`
+  - rarely used
