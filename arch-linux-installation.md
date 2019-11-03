@@ -88,7 +88,7 @@ echo '127.0.0.1    archdev.localdomain    localhost' >> /etc/hosts
 ```
 * install packages
 ```bash
-pacman -S networkmanager
+pacman -S networkmanager dhcpcd
 ```
 * enable services
 ```bash
