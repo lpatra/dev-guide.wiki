@@ -1,5 +1,7 @@
 # Wiki
 * [Home][home]
+## AWS
+## DevOps
 ## Linux
 * [Linux][linux]
 * [Arch Linux Installation][arch-linux-installation]
