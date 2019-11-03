@@ -10,5 +10,5 @@ pacman -Syu
 
 ### Install a package
 ```bash
-pacman -S pkgname
+pacman -S package_name
 ```
