@@ -3,10 +3,45 @@
 ## Introduction
 Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for latest updates. This wiki outlines some general customisations. 
 
+
+---
+### setup partitions
+* create partitions
+```
+/dev/sda
+  /dev/sda1 512M EFI
+  /dev/sda2 512M Linux  # for /boot
+  /dev/sda3 XXXG Linux  # for /
+```
+* format partitions
+```
+mkfs.fat -F32 /dev/sda1
+mkfs.ext4 /dev/sda2
+mkfs.ext4 /dev/sda2
+```
+* mount partitions
+```bash
+mount /dev/sda2 /mnt
+mkdir /mnt/boot
+mount /dev/sda1 /mnt/boot
+```
+
 ---
 ### pacstrap lts version
 ```bash
 pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-lts-firmware
+```
+
+---
+### setup network
+* install packages
+```bash
+pacman -S networkmanager
+```
+* enable services
+```bash
+systemctl enable NetworkManager
+systemctl enable dhcpcd
 ```
 
 ---
