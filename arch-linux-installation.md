@@ -1,4 +1,15 @@
 ---
+### Install vim
+* install package
+```bash
+pacman -S vim
+```
+* point vi to vim
+```bash
+...
+```
+
+---
 ### Adding user
 * Create the user `optimus`
 ```bash
@@ -14,7 +25,11 @@ usermod -aG wheel,audio,video,optical,storage,uucp optimus
 ```
 ---
 ### Install sudo
-
+- install the package
+```bash
+pacman -S sudo
+```
+* edit the sudo config using the `visudo` command and allow access for `wheel` group
 
 ---
 ### Setup a swap file
