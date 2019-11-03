@@ -33,3 +33,7 @@
   - **O(1)** time complexity for a edge weight lookup
   - **O(V<sup>2</sup>)** time complexity to iterate over all nodes
 - [Adjacency List](https://en.wikipedia.org/wiki/Adjacency_list)
+  - **O(E)** time complexity for a edge weight lookup
+- Edge List
+  - unordered list  of edges
+  - `[(u, v, w), ...]`
