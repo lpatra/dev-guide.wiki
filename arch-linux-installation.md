@@ -17,7 +17,7 @@ Refer the [official installation guide](https://wiki.archlinux.org/index.php/Ins
 ```
 mkfs.fat -F32 /dev/sda1
 mkfs.ext4 /dev/sda2
-mkfs.ext4 /dev/sda2
+mkfs.ext4 /dev/sda3
 ```
 * mount partitions
 ```bash
