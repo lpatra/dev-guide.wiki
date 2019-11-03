@@ -1,7 +1,7 @@
 # Arch Linux installation guide for EFI based systems
 
 ## Introduction
-Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for latest updates. This wiki outlines some general customisations. 
+Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for all the steps. This wiki outlines some general customisations. 
 
 
 ---
