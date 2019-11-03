@@ -56,6 +56,20 @@ echo '/swapfile none swap sw 0 0' >> /etc/fstab
 ```
 
 ---
+### Setup time and locale
+- set time
+```bash
+ln -sf /usr/share/zoneinfo/Europe/Dublin /etc/localtime
+hwclock --systohc
+```
+- uncomment locales in `/etc/locale.gen`
+- set locale
+```bash
+locale-gen
+echo 'LANG=en_US.UTF-8' >> /etc/locale.conf
+```
+
+---
 ### setup network
 - set hostname
 ```bash
