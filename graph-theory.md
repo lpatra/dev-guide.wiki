@@ -17,3 +17,5 @@
      towards the root node
     - edges away from root node - arborescence(out-tree)
     - edges towards from root node - anti-arborescence(in-tree)
+  - Directed Acyclic Graphs
+    - directed graphs with no cycles
