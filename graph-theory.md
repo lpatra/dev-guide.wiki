@@ -46,12 +46,12 @@
 - Shortest path problem
   - Given a weighted graph, find the  shortest path of edges from node A to node B
   - Algorithms: BFS(unweighted graph), Dijkstra's, Bellman-Ford, Floyd-Warshall, A*, and many more
-- ProblemName
-  - Description
-  - Algorithms: 
-- ProblemName
-  - Description
-  - Algorithms: 
+- Connectivity
+  - Does there exist a path between node A and node B
+  - Algorithms: use union find data structure or any search algorithm (eg. DFS)
+- Negative Cycle
+  - Does my weighted digraph have any negative cycles? If so where?
+  - Algorithms: Bellman-Ford, Floyd-Warshall
 - ProblemName
   - Description
   - Algorithms: 
