@@ -67,5 +67,8 @@
 - Minimum spanning tree (MST)
   - MST is a subset of the edges of a connected, edge-weighted graph that connects all the vertices together without any cycles and with the minimum possible total edge weight.
   - Algorithms: Kruskal's, Prim's & Boruvka's
+- Network flow: max flow
+  - with an infinite input source how much "flow" can we push through the network?
+  - Algorithms: Ford-Fulkerson, Edmonds-Karp & Dinic's algorithm
 
 
