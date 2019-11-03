@@ -34,7 +34,8 @@
 
 ## DS & Algo
 - [Graph Theory][graph-theory]
-
+  - [dfs][dfs]
+  - [bfs][bfs]
 
 
 [home]: https://https://github.com/lpatra/dev-guide/wiki/Home
@@ -59,3 +60,5 @@
 [pacman]: https://github.com/lpatra/dev-guide/wiki/pacman
 
 [graph-theory]: https://github.com/lpatra/dev-guide/wiki/graph-theory
+[dfs]: https://github.com/lpatra/dev-guide/wiki/dfs
+[bfs]: https://github.com/lpatra/dev-guide/wiki/bfs
