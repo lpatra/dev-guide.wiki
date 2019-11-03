@@ -6,6 +6,12 @@
 - Python
   - [conda][conda]
   - [jupyter][jupyter]
+- [node][node]
+- [jhipster][jhipster]
+
+
+## Database
+- [mongo][mongo]
 
 
 ## Cloud
@@ -35,6 +41,11 @@
 
 [conda]: https://github.com/lpatra/dev-guide/wiki/conda
 [jupyter]: https://github.com/lpatra/dev-guide/wiki/jupyter
+
+[node]: https://github.com/lpatra/dev-guide/wiki/node
+[jhipster]: https://github.com/lpatra/dev-guide/wiki/jhipster
+
+[mongo]: https://github.com/lpatra/dev-guide/wiki/mongo
 
 [aws]: https://github.com/lpatra/dev-guide/wiki/aws
 [serverless]: https://github.com/lpatra/dev-guide/wiki/serverless
