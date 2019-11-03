@@ -5,7 +5,7 @@ Refer the [official installation guide](https://wiki.archlinux.org/index.php/Ins
 
 
 ---
-### setup partitions
+### Setup Partitions
 * create partitions
 ```
 /dev/sda
