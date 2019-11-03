@@ -9,6 +9,7 @@
   - edge can contain certain weight
   - both directed and undirected graphs can be weighted
   - `(u, v, w)` : an edge from vertex `u` to `v` with weight `w`
+
 - Some Special Graphs
   - Tree - an undirected graph with no cycles
     - even a list is a tree
@@ -21,3 +22,6 @@
     - directed graphs with no cycles
   - Bipartite Graph
     - whose vertices can be split into two independent groups `U`, `V` such that every edge connects between `U` and `V` 
+  - Complete Graph
+    - there is a unique edge between every pair of vertices
+    - represented as **K<sub>n</sub>**
