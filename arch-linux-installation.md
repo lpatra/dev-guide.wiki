@@ -47,20 +47,6 @@ arch-chroot /mnt
 ```
 
 ---
-### Setup a swap file
-* setup a swap file of 2GB
-```bash
-fallocate -l 2G /swapfile
-mkswap /swapfile
-chmod 600 /swapfile
-swapon /swapfile
-```
-* add it to fstab
-```bash
-echo '/swapfile none swap sw 0 0' >> /etc/fstab
-```
-
----
 ### Setup time and locale
 - set time
 ```bash
@@ -72,6 +58,20 @@ hwclock --systohc
 ```bash
 locale-gen
 echo 'LANG=en_US.UTF-8' >> /etc/locale.conf
+```
+
+---
+### Setup a swap file
+* setup a swap file of 2GB
+```bash
+fallocate -l 2G /swapfile
+mkswap /swapfile
+chmod 600 /swapfile
+swapon /swapfile
+```
+* add it to fstab
+```bash
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
 ```
 
 ---
