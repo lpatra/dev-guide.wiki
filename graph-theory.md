@@ -1,4 +1,8 @@
 ### Types of Graphs
 - **Undirected** graph - edges have no orientation
+  - `(u, v)` : an edge between vertex `u` and `v`
 - **Directed** graph (digraph) - edges have orientation
+  - `(u, v)` : an edge from vertex `u` to `v`
 - **Weighted** graph - edge can contain certain weight
+  - both directed and undirected graphs can be weighted
+  - `(u, v, w)` : an edge from vertex `u` to `v` with weight `w`
