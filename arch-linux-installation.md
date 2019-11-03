@@ -35,7 +35,7 @@ mount /dev/sda2 /mnt/boot
 ### Install Arch Linux
 - pacstrap lts version
 ```bash
-pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-lts-firmware
+pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-firmware
 ```
 - generate the fstab
 ```bash
