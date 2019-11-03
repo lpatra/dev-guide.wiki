@@ -32,4 +32,4 @@
   - space efficient for dense graph - **O(V<sup>2</sup>)** space complexity
   - **O(1)** time complexity for a edge weight lookup
   - **O(V<sup>2</sup>)** time complexity to iterate over all nodes
-- [Adjacency List]()
+- [Adjacency List](https://en.wikipedia.org/wiki/Adjacency_list)
