@@ -1,17 +1,34 @@
-# Arch Linux Installation guide for EFI based systems
+# Arch Linux installation guide for EFI based systems
 
 ## Introduction
 Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for latest updates. This wiki outlines some general customisations. 
 
 ---
-### Install vim
-* install package
+### pacstrap lts version
 ```bash
-pacman -S vim
+pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-lts-firmware
 ```
-* point vi to vim
+
+---
+### install grub
+* download packages
 ```bash
-...
+pacman -S grub efibootmgr
+```
+* mount EFI partition
+```bash
+mkdir /boot/efi
+mount /dev/sda1 /boot/efi
+```
+
+* install grub
+```
+grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=grub_efi 
+```
+
+* configure grub
+```bash
+grub-mkconfig -o /boot/grub/grub.cfg
 ```
 
 ---
