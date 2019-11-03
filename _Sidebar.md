@@ -39,6 +39,10 @@
 [aws]: https://github.com/lpatra/dev-guide/wiki/aws
 [serverless]: https://github.com/lpatra/dev-guide/wiki/serverless
 
+[gradle]: https://github.com/lpatra/dev-guide/wiki/gradle
+[docker]: https://github.com/lpatra/dev-guide/wiki/docker
+[vagrant]: https://github.com/lpatra/dev-guide/wiki/vagrant
+
 [linux]: https://github.com/lpatra/dev-guide/wiki/linux
 [arch-linux-installation]: https://github.com/lpatra/dev-guide/wiki/arch-linux-installation
 [pacman]: https://github.com/lpatra/dev-guide/wiki/pacman
