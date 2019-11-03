@@ -3,6 +3,11 @@
 ## Introduction
 Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for all the steps. This wiki outlines some general customisations. 
 
+---
+### Set ntp time
+```bash
+timedatectl set-ntp true
+```
 
 ---
 ### Setup Partitions
