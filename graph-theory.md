@@ -51,7 +51,7 @@
   - Algorithms: use union find data structure or any search algorithm (eg. DFS)
 - Negative Cycle
   - Does my weighted digraph have any negative cycles? If so where?
-  - Algorithms: Bellman-Ford, Floyd-Warshall
+  - Algorithms: Bellman-Ford and Floyd-Warshall
 - ProblemName
   - Description
   - Algorithms: 
