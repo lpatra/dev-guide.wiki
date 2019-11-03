@@ -27,20 +27,16 @@ mount /dev/sda2 /mnt/boot
 ```
 
 ---
-### pacstrap lts version
+### Install Arch Linux
+- pacstrap lts version
 ```bash
 pacstrap /mnt base base-devel linux-lts linux-lts-headers linux-lts-firmware
 ```
-
----
-### generate the fstab
+- generate the fstab
 ```bash
 genfstab -U -p /mnt >> /mnt/etc/fstab
 ```
-
-
----
-### chroot to the system
+- chroot to the system
 ```bash
 arch-chroot /mnt
 ```
