@@ -19,3 +19,5 @@
     - edges towards from root node - anti-arborescence(in-tree)
   - Directed Acyclic Graphs
     - directed graphs with no cycles
+  - Bipartite Graph
+    - whose vertices can be split into two independent groups `U`, `V` such that every edge connects between `U` and `V` 
