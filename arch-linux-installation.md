@@ -44,6 +44,21 @@ genfstab -U -p /mnt >> /mnt/etc/fstab
 ```bash
 arch-chroot /mnt
 ```
+
+---
+### Setup a swap file
+* setup a swap file of 2GB
+```bash
+fallocate -l 2G /swapfile
+mkswap /swapfile
+chmod 600 /swapfile
+swapon /swapfile
+```
+* add it to fstab
+```bash
+echo '/swapfile none swap sw 0 0' >> /etc/fstab
+```
+
 ---
 ### setup network
 * install packages
@@ -57,7 +72,35 @@ systemctl enable dhcpcd
 ```
 
 ---
-### install grub
+### Set up Users
+- setup root password
+```bash
+passwd
+```
+#### Add a new user
+* Create the user `optimus`
+```bash
+useradd -m optimus
+```
+* Set passwd for `optimus`
+```bash
+passwd optimus
+```
+* Add `optimus` to various groups
+```bash
+usermod -aG wheel,audio,video,optical,storage,uucp optimus
+```
+#### Install sudo
+- install the package
+```bash
+pacman -S sudo
+```
+* edit the sudo config using the `visudo` command and allow access for `wheel` group
+
+
+
+---
+### install grub bootloader
 * download packages
 ```bash
 pacman -S grub efibootmgr
@@ -76,40 +119,4 @@ grub-install --target=x86_64-efi --efi-directory=/boot/efi --bootloader-id=grub_
 * configure grub
 ```bash
 grub-mkconfig -o /boot/grub/grub.cfg
-```
-
----
-### Adding user
-* Create the user `optimus`
-```bash
-useradd -m optimus
-```
-* Set passwd for `optimus`
-```bash
-passwd optimus
-```
-* Add `optimus` to various groups
-```bash
-usermod -aG wheel,audio,video,optical,storage,uucp optimus
-```
----
-### Install sudo
-- install the package
-```bash
-pacman -S sudo
-```
-* edit the sudo config using the `visudo` command and allow access for `wheel` group
-
----
-### Setup a swap file
-* setup a swap file of 2GB
-```bash
-fallocate -l 2G /swapfile
-mkswap /swapfile
-chmod 600 /swapfile
-swapon /swapfile
-```
-* add it to fstab
-```bash
-echo '/swapfile none swap sw 0 0' >> /etc/fstab
 ```
