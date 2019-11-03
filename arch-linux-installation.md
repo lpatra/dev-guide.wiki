@@ -1,3 +1,4 @@
+---
 ### Adding user
 * Create the user `optimus`
 ```bash
@@ -11,9 +12,10 @@ passwd optimus
 ```bash
 usermod -aG wheel,audio,video,optical,storage,uucp optimus
 ```
-
+---
 ### Install sudo
 
+---
 ### Setup a swap file
 * setup a swap file of 2GB
 ```bash
