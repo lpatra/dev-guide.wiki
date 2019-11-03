@@ -55,14 +55,14 @@
 - Strongly Connected Components
   - self contained cycles with in a directed graph where every vertex in a given cycle can reach every other vertex in the same cycle 
   - Algorithms: Tarjan's and Kosaraju's algoritm
-- ProblemName
-  - Description
+- Travelling Salesman problem
+  - Given a list of cities and the distances between each pair of cities, what is the shortest possible route that each city exactly once and returns to the origin city?
+  - Algorithms: Held-Karp, branch and bound, many approximation algorithms like ant colony algorithm
+- Bridges
+  - bridges is any edge in a graph whose removal increases the number of connected components in the graph 
   - Algorithms: 
-- ProblemName
-  - Description
-  - Algorithms: 
-- ProblemName
-  - Description
+- Articulation points
+  - is a vertex in the graph whose removal increases the number of connected components in the graph
   - Algorithms: 
 - ProblemName
   - Description
