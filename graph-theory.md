@@ -43,31 +43,31 @@
 ---
 
 ### Common Graph Theory Problems
-- Shortest path problem
+1. Shortest path problem
   - Given a weighted graph, find the  shortest path of edges from node A to node B
   - Algorithms: BFS(unweighted graph), Dijkstra's, Bellman-Ford, Floyd-Warshall, A*, and many more
-- Connectivity
+2. Connectivity
   - Does there exist a path between node A and node B
   - Algorithms: use union find data structure or any search algorithm (eg. DFS)
-- Negative Cycle
+3. Negative Cycle
   - Does my weighted digraph have any negative cycles? If so where?
   - Algorithms: Bellman-Ford and Floyd-Warshall
-- Strongly Connected Components
+4. Strongly Connected Components
   - self contained cycles with in a directed graph where every vertex in a given cycle can reach every other vertex in the same cycle 
   - Algorithms: Tarjan's and Kosaraju's algoritm
-- Travelling Salesman problem
+5. Travelling Salesman problem
   - Given a list of cities and the distances between each pair of cities, what is the shortest possible route that each city exactly once and returns to the origin city?
   - Algorithms: Held-Karp, branch and bound, many approximation algorithms like ant colony algorithm
-- Bridges
+6. Bridges
   - bridges is any edge in a graph whose removal increases the number of connected components in the graph 
   - Algorithms: 
-- Articulation points
+7. Articulation points
   - is a vertex in the graph whose removal increases the number of connected components in the graph
   - Algorithms: 
-- Minimum spanning tree (MST)
+8. Minimum spanning tree (MST)
   - MST is a subset of the edges of a connected, edge-weighted graph that connects all the vertices together without any cycles and with the minimum possible total edge weight.
   - Algorithms: Kruskal's, Prim's & Boruvka's
-- Network flow: max flow
+9. Network flow: max flow
   - with an infinite input source how much "flow" can we push through the network?
   - Algorithms: Ford-Fulkerson, Edmonds-Karp & Dinic's algorithm
 
