@@ -1,7 +1,24 @@
 # Wiki
 * [Home][home]
-## AWS
+
+---
+## Dev
+- Python
+  - [conda][conda]
+  - [jupyter][jupyter]
+
+---
+## Cloud
+- [aws][aws]
+- [serverless][serverless]
+
+---
 ## DevOps
+- [gradle][gradle]
+- [docker][docker]
+- [vagrant][vagrant]
+
+---
 ## Linux
 * [Linux][linux]
 - Arch Linux
