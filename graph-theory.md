@@ -43,4 +43,5 @@
 ---
 
 ### Common Graph Theory Problems
-
+#### Shortest path problem
+Given a weighted graph, find the  shortest path of edges from node A to node B
