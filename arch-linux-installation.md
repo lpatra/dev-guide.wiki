@@ -57,6 +57,16 @@ echo '/swapfile none swap sw 0 0' >> /etc/fstab
 
 ---
 ### setup network
+- set hostname
+```bash
+echo 'archdev' >> /etc/hostname
+```
+- set /etc/hosts
+```bash
+echo '127.0.0.1    localhost' >> /etc/hosts
+echo '::1          localhost' >> /etc/hosts
+echo '127.0.0.1    archdev.localdomain    localhost' >> /etc/hosts
+```
 * install packages
 ```bash
 pacman -S networkmanager
