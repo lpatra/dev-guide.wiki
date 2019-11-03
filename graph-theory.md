@@ -9,7 +9,6 @@
   - edge can contain certain weight
   - both directed and undirected graphs can be weighted
   - `(u, v, w)` : an edge from vertex `u` to `v` with weight `w`
-
 - Some Special Graphs
   - Tree - an undirected graph with no cycles
     - even a list is a tree
