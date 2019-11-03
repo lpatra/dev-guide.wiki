@@ -52,9 +52,9 @@
 - Negative Cycle
   - Does my weighted digraph have any negative cycles? If so where?
   - Algorithms: Bellman-Ford and Floyd-Warshall
-- ProblemName
-  - Description
-  - Algorithms: 
+- Strongly Connected Components
+  - self contained cycles with in a directed graph where every vertex in a given cycle can reach every other vertex in the same cycle 
+  - Algorithms: Tarjan's and Kosaraju's algoritm
 - ProblemName
   - Description
   - Algorithms: 
