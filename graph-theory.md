@@ -24,3 +24,12 @@
   - Complete Graph
     - there is a unique edge between every pair of vertices
     - represented as **K<sub>n</sub>**
+
+---
+
+### Representing Graphs
+- [Adjacency Matrix](https://en.wikipedia.org/wiki/Adjacency_matrix)
+  - **O(V<sup>2</sup>)** space complexity
+  - **O(1)** search time complexity
+  - **O(V<sup>2</sup>)** time complexity to iterate over all nodes
+- [Adjacency List]()
