@@ -64,8 +64,8 @@
 - Articulation points
   - is a vertex in the graph whose removal increases the number of connected components in the graph
   - Algorithms: 
-- ProblemName
-  - Description
-  - Algorithms: 
+- Minimum spanning tree (MST)
+  - MST is a subset of the edges of a connected, edge-weighted graph that connects all the vertices together without any cycles and with the minimum possible total edge weight.
+  - Algorithms: Kruskal's, Prim's & Boruvka's
 
 
