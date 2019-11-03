@@ -1,3 +1,8 @@
+# Arch Linux Installation guide for EFI based systems
+
+## Introduction
+Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for latest updates. This wiki outlines some general customisations. 
+
 ---
 ### Install vim
 * install package
