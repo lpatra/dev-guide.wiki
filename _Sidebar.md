@@ -28,6 +28,10 @@
 - [Graph Theory][graph-theory]
 
 [home]: https://https://github.com/lpatra/dev-guide/wiki/Home
+
+[aws]: https://github.com/lpatra/dev-guide/wiki/aws
+[serverless]: https://github.com/lpatra/dev-guide/wiki/serverless
+
 [linux]: https://github.com/lpatra/dev-guide/wiki/linux
 [arch-linux-installation]: https://github.com/lpatra/dev-guide/wiki/arch-linux-installation
 [pacman]: https://github.com/lpatra/dev-guide/wiki/pacman
