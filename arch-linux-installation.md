@@ -162,3 +162,12 @@ sudo pacman -Syu
 ```bash
 sudo pacman -S xorg
 ```
+* install a desktop env
+```bash
+sudo pacman -S xfce4 xfce4-goodies
+```
+* install and setup login manager
+```bash
+pacman -S lxdm
+systemctl enable lxdm.service
+```
