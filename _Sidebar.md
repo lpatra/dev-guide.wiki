@@ -3,11 +3,15 @@
 
 
 ## Dev
+- Java
+  - [testing][java-testing]
 - Python
   - [conda][conda]
   - [jupyter][jupyter]
 - [node][node]
 - [jhipster][jhipster]
+
+
 
 
 ## Database
@@ -39,6 +43,8 @@
 
 
 [home]: https://https://github.com/lpatra/dev-guide/wiki/Home
+
+[java-testing]: https://github.com/lpatra/dev-guide/wiki/java-testing
 
 [conda]: https://github.com/lpatra/dev-guide/wiki/conda
 [jupyter]: https://github.com/lpatra/dev-guide/wiki/jupyter
