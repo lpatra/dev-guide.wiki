@@ -156,21 +156,15 @@ grub-mkconfig -o /boot/grub/grub.cfg
 ### install gui
 * update system
 ```bash
-sudo pacman -Syu
+pacman -Syu
 ```
 * install xorg
 ```bash
-sudo pacman -S xorg
+pacman -S xorg
 ```
 * install a desktop env
-  - xfce
-```bash
-sudo pacman -S xfce4 xfce4-goodies
-```
-  - kde
-```bash
-sudo pacman -S plasma
-```
+  - xfce: `pacman -S xfce4 xfce4-goodies`
+  - kde: `sudo pacman -S plasma`
 * install and setup login manager
 ```bash
 pacman -S lxdm
