@@ -163,8 +163,13 @@ sudo pacman -Syu
 sudo pacman -S xorg
 ```
 * install a desktop env
+  - xfce
 ```bash
 sudo pacman -S xfce4 xfce4-goodies
+```
+  - kde
+```bash
+sudo pacman -S plasma
 ```
 * install and setup login manager
 ```bash
