@@ -150,3 +150,15 @@ cp /boot/efi/EFI/GRUB/grubx64.efi /boot/efi/EFI/BOOT/BOOTX64.EFI
 ```bash
 grub-mkconfig -o /boot/grub/grub.cfg
 ```
+- unmount and reboot
+
+---
+### install gui
+* update system
+```bash
+sudo pacman -Syu
+```
+* install xorg
+```bash
+sudo pacman -S xorg
+```
