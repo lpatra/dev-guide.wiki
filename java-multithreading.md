@@ -10,5 +10,5 @@ t.join()
 ```
 - stop a thread
 ```java
-...
+thread.interrupt();
 ```
