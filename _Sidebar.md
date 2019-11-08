@@ -10,9 +10,8 @@
   - [jupyter][jupyter]
 - [node][node]
 - [jhipster][jhipster]
-
-
-
+- Multithreading
+  - [Java][java-multithreading]
 
 ## Database
 - [mongo][mongo]
@@ -51,6 +50,7 @@
 
 [node]: https://github.com/lpatra/dev-guide/wiki/node
 [jhipster]: https://github.com/lpatra/dev-guide/wiki/jhipster
+[java-multithreading]: https://github.com/lpatra/dev-guide/wiki/java-multithreading
 
 [mongo]: https://github.com/lpatra/dev-guide/wiki/mongo
 
