@@ -154,6 +154,8 @@ grub-mkconfig -o /boot/grub/grub.cfg
 
 ---
 ### install gui
+* install graphics drivers
+  * for virtualbox install guest additions as mentioned in the [wiki](https://wiki.archlinux.org/index.php/VirtualBox#Install_the_Guest_Additions)
 * update system
 ```bash
 pacman -Syu
