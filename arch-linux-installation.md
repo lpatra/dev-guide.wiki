@@ -113,7 +113,7 @@ passwd optimus
 ```
 * Add `optimus` to various groups
 ```bash
-usermod -aG wheel,audio,video,optical,storage,uucp,vboxusers optimus
+usermod -aG wheel,audio,video,optical,storage,uucp optimus
 ```
 #### Install sudo
 - install the package
