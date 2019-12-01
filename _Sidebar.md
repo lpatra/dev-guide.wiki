@@ -54,7 +54,7 @@
 [jhipster]: https://github.com/lpatra/dev-guide/wiki/jhipster
 [java-multithreading]: https://github.com/lpatra/dev-guide/wiki/java-multithreading
 
-[gradle-commands]: https://github.com/lpatra/dev-guide/wiki/java-commands
+[gradle-commands]: https://github.com/lpatra/dev-guide/wiki/gradle-commands
 
 [mongo]: https://github.com/lpatra/dev-guide/wiki/mongo
 
