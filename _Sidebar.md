@@ -12,6 +12,8 @@
 - [jhipster][jhipster]
 - Multithreading
   - [Java][java-multithreading]
+- Gradle
+  - [gradle][gradle-commands]
 
 ## Database
 - [mongo][mongo]
