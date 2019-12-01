@@ -13,7 +13,7 @@
 - Multithreading
   - [Java][java-multithreading]
 - Gradle
-  - [gradle][gradle-commands]
+  - [Gradle Commands][gradle-commands]
 
 ## Database
 - [mongo][mongo]
