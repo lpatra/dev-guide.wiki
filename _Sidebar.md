@@ -35,6 +35,8 @@
 - Arch Linux
   - [installation][arch-linux-installation]
   - [pacman][pacman]
+- shell
+  - [shell][linux-shell]
 
 
 ## DS & Algo
@@ -68,6 +70,7 @@
 [linux]: https://github.com/lpatra/dev-guide/wiki/linux
 [arch-linux-installation]: https://github.com/lpatra/dev-guide/wiki/arch-linux-installation
 [pacman]: https://github.com/lpatra/dev-guide/wiki/pacman
+[linux-shell]: https://github.com/lpatra/dev-guide/wiki/linux-shell
 
 [graph-theory]: https://github.com/lpatra/dev-guide/wiki/graph-theory
 [dfs]: https://github.com/lpatra/dev-guide/wiki/dfs
