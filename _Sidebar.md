@@ -4,6 +4,7 @@
 
 ## Dev
 - Java
+  - [code-snippets][java-code-snippets]
   - [testing][java-testing]
 - Python
   - [conda][conda]
@@ -47,6 +48,7 @@
 
 [home]: https://https://github.com/lpatra/dev-guide/wiki/Home
 
+[java-code-snippets]: https://github.com/lpatra/dev-guide/wiki/java-code-snippets
 [java-testing]: https://github.com/lpatra/dev-guide/wiki/java-testing
 
 [conda]: https://github.com/lpatra/dev-guide/wiki/conda
