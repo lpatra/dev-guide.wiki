@@ -1,4 +1,5 @@
 - current time in ISO format
 ```java
-String dateString = ZonedDateTime.now(ZoneOffset.UTC).format(DateTimeFormatter.ISO_INSTANT)
+String dateString = ZonedDateTime.now(ZoneOffset.UTC)
+    .format(DateTimeFormatter.ISO_INSTANT)
 ```
