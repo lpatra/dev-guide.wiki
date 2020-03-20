@@ -4,6 +4,13 @@
 Refer the [official installation guide](https://wiki.archlinux.org/index.php/Installation_guide) for all the steps. This wiki outlines some general customisations. 
 
 ---
+### Keyboard
+- If you are setting up arch linux in a virtual box inside a mac, then stick to the default keyboard layout as there is no appropriate keyboard layout for apple international keyboard
+- Set the console font as follows
+```bash
+setfont /usr/share/kbd/consolefonts/Lat2-Terminus16.psfu.gz
+```
+---
 ### Set ntp time
 ```bash
 timedatectl set-ntp true
