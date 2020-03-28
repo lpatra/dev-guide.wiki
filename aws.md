@@ -16,7 +16,7 @@ COMMAND --profile my.profile.name
 - set the following env variables
 
 ```bash
-export  AWS_ACCESS_KEY_ID=xxxxxxxxxxxxxxx
-export  AWS_SECRET_ACCESS_KEY=xxxxxxxxxxxxxxx
-export  AWS_DEFAULT_REGION=us-east-1
+export AWS_ACCESS_KEY_ID=xxxxxxxxxxxxxxx
+export AWS_SECRET_ACCESS_KEY=xxxxxxxxxxxxxxx
+export AWS_DEFAULT_REGION=us-east-1
 ```
