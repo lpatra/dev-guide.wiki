@@ -32,7 +32,8 @@
 
 
 ## Linux
-* [Linux][linux]
+- [Linux][linux]
+  - [System Commands][linux-system-commands]
 - Arch Linux
   - [installation][arch-linux-installation]
   - [pacman][pacman]
@@ -70,6 +71,7 @@
 [vagrant]: https://github.com/lpatra/dev-guide/wiki/vagrant
 
 [linux]: https://github.com/lpatra/dev-guide/wiki/linux
+[linux-system-commands]: https://github.com/lpatra/dev-guide/wiki/linux-system-commands
 [arch-linux-installation]: https://github.com/lpatra/dev-guide/wiki/arch-linux-installation
 [pacman]: https://github.com/lpatra/dev-guide/wiki/pacman
 [linux-shell]: https://github.com/lpatra/dev-guide/wiki/linux-shell
