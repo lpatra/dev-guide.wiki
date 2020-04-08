@@ -33,7 +33,7 @@
 
 ## Linux
 - [Linux][linux]
-  - [System Commands][linux-system-commands]
+  - [system-commands][linux-system-commands]
 - Arch Linux
   - [installation][arch-linux-installation]
   - [pacman][pacman]
