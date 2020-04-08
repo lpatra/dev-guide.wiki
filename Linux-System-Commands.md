@@ -1,7 +1,7 @@
 ---
 
 ### Memory
-#### Usage
+#### Memory Usage
 ```bash
 free -h
 
