@@ -14,4 +14,7 @@ rustup show
 - override toolchain for a particular directory
 ```bash
 rustup override set nightly
+
+# downgrade to an older version
+rustup override set nightly-2018-02-21
 ```
