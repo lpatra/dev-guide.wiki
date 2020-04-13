@@ -7,3 +7,7 @@ rustup update
 ```bash
 rustup self update
 ```
+- check current toolchain
+```bash
+rustup show
+```
