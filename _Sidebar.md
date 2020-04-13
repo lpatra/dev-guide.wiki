@@ -10,7 +10,7 @@
   - [conda][conda]
   - [jupyter][jupyter]
 - Rust
-  - [rustup][rustup]
+  - [Rustup][rustup]
 - [node][node]
 - [jhipster][jhipster]
 - Multithreading
