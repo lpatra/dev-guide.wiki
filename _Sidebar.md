@@ -9,6 +9,8 @@
 - Python
   - [conda][conda]
   - [jupyter][jupyter]
+- Rust
+  - [rustup][rustup]
 - [node][node]
 - [jhipster][jhipster]
 - Multithreading
@@ -54,6 +56,8 @@
 
 [conda]: https://github.com/lpatra/dev-guide/wiki/conda
 [jupyter]: https://github.com/lpatra/dev-guide/wiki/jupyter
+
+[rustup]: https://github.com/lpatra/dev-guide/wiki/rustup
 
 [node]: https://github.com/lpatra/dev-guide/wiki/node
 [jhipster]: https://github.com/lpatra/dev-guide/wiki/jhipster
