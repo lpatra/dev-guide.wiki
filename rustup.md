@@ -11,3 +11,7 @@ rustup self update
 ```bash
 rustup show
 ```
+- override toolchain for a particular directory
+```bash
+rustup override set nightly
+```
