@@ -4,8 +4,9 @@
 
 ## Dev
 - Java
-  - [code-snippets][java-code-snippets]
-  - [testing][java-testing]
+  - [Code Snippets][java-code-snippets]
+  - [Java Testing][java-testing]
+  - [Design Patterns][java-design-patterns]
 - Python
   - [conda][conda]
   - [jupyter][jupyter]
@@ -53,6 +54,8 @@
 
 [java-code-snippets]: https://github.com/lpatra/dev-guide/wiki/java-code-snippets
 [java-testing]: https://github.com/lpatra/dev-guide/wiki/java-testing
+[java-design-patterns]: https://github.com/lpatra/dev-guide/wiki/java-design-patterns
+
 
 [conda]: https://github.com/lpatra/dev-guide/wiki/conda
 [jupyter]: https://github.com/lpatra/dev-guide/wiki/jupyter
