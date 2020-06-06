@@ -1,6 +1,6 @@
 #### Creating Objects
 - Avoid exceptions from constructors
-  - constructors mostly be initialising variables passed as params
+  - constructors mostly should be initialising variables passed as params
   - so use a factory pattern if you need to initialise the class by doing some other operations like loading a file etc..
     - [constructors vs static factory method](https://www.baeldung.com/java-constructors-vs-static-factory-methods)
 
